@@ -12,7 +12,7 @@ Raporty detekcji ataków to kompleksowe zestawienia wykrytych incydentów bezpie
 ## Metadane plików
 Metadane plików stanowią informacje opisujące właściwości i charakterystyki plików na poziomie metadanych. Zawierają dane takie jak: nazwa pliku, rozmiar, data utworzenia, modyfikacji, a także informacje o typie pliku i ścieżce dostępu. Te szczegóły są kluczowe dla narzędzi EDR, pomagając w identyfikacji, klasyfikacji oraz analizie plików pod kątem potencjalnych zagrożeń. Analiza metadanych plików umożliwia szybkie wykrycie podejrzanych lub niebezpiecznych elementów, wspomagając proces identyfikacji i reakcji na ewentualne ataki czy działania złośliwego oprogramowania. Skuteczne wykorzystanie metadanych plików wspiera działania związane z bezpieczeństwem sieciowym, umożliwiając szybką reakcję na ewentualne incydenty oraz minimalizując ryzyko ich skutków.
 
-##Logi ruchu sieciowego
+## Logi ruchu sieciowego
 Logi ruchu sieciowego to szczegółowe zapisy dotyczące przesyłanych danych, obejmujące informacje o adresach IP, portach, protokołach oraz rodzaju pakietów w sieci. Te dane są kluczowe dla narzędzi EDR, umożliwiając analizę ruchu sieciowego w czasie rzeczywistym oraz identyfikację podejrzanych lub niebezpiecznych zachowań. Analiza logów ruchu sieciowego pozwala na wykrywanie anomalii, ataków typu DDoS czy prób nieautoryzowanego dostępu. Dzięki tym informacjom narzędzia EDR mogą szybko reagować na zagrożenia, blokować niebezpieczne połączenia czy ostrzegać przed potencjalnymi atakami, wzmacniając w ten sposób bezpieczeństwo infrastruktury sieciowej.
 
 
